@@ -6,4 +6,6 @@ Welcome to the hulahoop wiki!
 
 **3.清除form的数据：** blog.csdn.net/u012246342/article/details/47167659
 
-**4.鼠标悬停在a上时打开b，鼠标离开a且不在b上时则关闭b：**https://jsfiddle.net/hsfzxjy/rs776m3r/7/
+**4.鼠标悬停在a上时打开b，鼠标离开a且不在b上时则关闭b：** https://jsfiddle.net/hsfzxjy/rs776m3r/7/
+
+**5.拉取dev分支的内容：** git pull https://github.com/dollyy/hulahoop.git dev:dev
